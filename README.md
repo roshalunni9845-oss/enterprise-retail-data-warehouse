@@ -106,12 +106,6 @@ Headline numbers for the full data period (1 December 2010 to 9 December 2011):
 
 ---
 
-## 📌 Data Source
-
-[Name the dataset and add a link here, if it is a public one.]
-
----
-
 ## 🔮 Possible Next Steps
 
 - Decide whether to remove exact duplicate rows, and document the impact on the totals.
